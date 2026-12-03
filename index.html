@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dr. Matthias Faust – Atmospheric Scientist</title>
+  <meta name="description" content="Dr. Matthias Faust, atmospheric scientist. Modelling of the coupled land, atmosphere and aerosol system with ICON and COSMO.">
+  <meta name="author" content="Matthias Faust">
+  <link rel="canonical" href="https://mttfst.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Dr. Matthias Faust – Atmospheric Scientist">
+  <meta property="og:description" content="Modelling of the coupled land, atmosphere and aerosol system with ICON and COSMO.">
+  <meta property="og:url" content="https://mttfst.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">Dr. Matthias Faust</a>
+      <ul class="nav">
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#software">Software</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero" id="top" style="--hero-image: url('assets/hero.jpg')">
+    <div class="hero-text">
+      <h1 class="name">Dr. Matthias Faust</h1>
+      <p class="tagline">Atmospheric scientist · Land–atmosphere modelling with ICON</p>
+      <ul class="links">
+        <li><a href="https://orcid.org/0000-0003-1389-8713">ORCID</a></li>
+        <li><a href="https://github.com/mttfst">GitHub</a></li>
+      </ul>
+    </div>
+    <p class="hero-caption">Vertical dispersion of simulated particles, coloured by particle size</p>
+  </header>
+
+  <main>
+    <section id="about" class="wrap">
+      <h2>About</h2>
+      <div class="about">
+        <img class="portrait" src="assets/portrait.jpg" width="640" height="640"
+             alt="Portrait of Matthias Faust">
+        <p>Atmospheric scientist with more than ten years of experience in modelling the coupled land,
+          atmosphere and aerosol system. Developer of model components for ICON and COSMO, all published
+          as open-source code. Experienced in large simulations on national supercomputers and in
+          securing computing time as lead applicant.</p>
+      </div>
+    </section>
+
+    <!-- Scroll-driven animation. Frames: data-frames with {i} (zero-padded to data-pad digits), data-count frames.
+         With data-count="0" a placeholder is drawn. -->
+    <section class="scrolly" aria-label="Animation of model output"
+             data-frames="assets/anim/frame_{i}.png" data-count="0" data-pad="3">
+      <div class="scrolly-sticky">
+        <canvas class="scrolly-canvas" width="1600" height="900"></canvas>
+        <p class="scrolly-caption">Placeholder animation – model output frames follow. Scroll to advance time.</p>
+      </div>
+    </section>
+
+    <div class="wrap">
+    <section id="research">
+      <h2>Research Interests</h2>
+      <p>How changes in land use and land cover affect clouds, precipitation, drought and water
+        availability, studied with ICON under scenarios of future climate and land use.</p>
+    </section>
+
+    <section id="position">
+      <h2>Position</h2>
+      <dl class="entries">
+        <div class="entry">
+          <dt>since 10/2025</dt>
+          <dd><strong>Visiting Researcher</strong>, GEOMAR Helmholtz Centre for Ocean Research, Kiel</dd>
+        </div>
+        <div class="entry">
+          <dt>2015–2026</dt>
+          <dd>Research Assistant, Doctoral Researcher and Postdoctoral Researcher, Leibniz Institute for
+            Tropospheric Research (TROPOS), Leipzig – projects <em>Clean Cloud</em> (EU),
+            <em>Airplast</em> and <em>SOARiAL</em></dd>
+        </div>
+        <div class="entry">
+          <dt>11/2023</dt>
+          <dd>Dr. rer. nat. in Meteorology, Leipzig University / TROPOS – thesis:
+            <em>Modelling of Dust Emissions from Agricultural Sources in Europe</em></dd>
+        </div>
+      </dl>
+    </section>
+
+    <section id="publications">
+      <h2>Publications</h2>
+      <h3>Peer-reviewed articles</h3>
+      <ol class="pubs">
+        <li>
+          <span class="year">2025</span>
+          <span class="authors">S. Gómez Maqueo Anaya, D. Althausen, J. Hofer, M. Haarig, U. Wandinger, B. Heinold,
+            I. Tegen, <b>M. Faust</b>, H. Baars, A. Ansmann, R. Engelmann, A. Skupin, B. Heese, K. Schepanski:</span>
+          <span class="title">Investigating the link between mineral dust hematite content and intensive optical
+            properties by means of lidar measurements and aerosol modeling.</span>
+          <span class="venue">Atmos. Chem. Phys., 25, 9737–9764.</span>
+          <a href="https://doi.org/10.5194/acp-25-9737-2025">doi:10.5194/acp-25-9737-2025</a>
+        </li>
+        <li>
+          <span class="year">2024</span>
+          <span class="authors">S. Gómez Maqueo Anaya, D. Althausen, <b>M. Faust</b>, H. Baars, B. Heinold, J. Hofer,
+            I. Tegen, A. Ansmann, R. Engelmann, A. Skupin, B. Heese, K. Schepanski:</span>
+          <span class="title">The implementation of dust mineralogy in COSMO5.05-MUSCAT.</span>
+          <span class="venue">Geosci. Model Dev., 17, 1271–1295.</span>
+          <a href="https://doi.org/10.5194/gmd-17-1271-2024">doi:10.5194/gmd-17-1271-2024</a>
+        </li>
+        <li>
+          <span class="year">2022</span>
+          <span class="authors">S. Münch, N. Papke, M. Leue, <b>M. Faust</b>, K. Schepanski, P. Siller, U. Roesler,
+            U. Nübel, T. Kabelitz, T. Amon, R. Funk:</span>
+          <span class="title">Differences in the sediment composition of wind eroded sandy soils before and after
+            fertilization with poultry manure.</span>
+          <span class="venue">Soil Tillage Res., 215, 105205.</span>
+          <a href="https://doi.org/10.1016/j.still.2021.105205">doi:10.1016/j.still.2021.105205</a>
+        </li>
+        <li>
+          <span class="year">2021</span>
+          <span class="authors">M. Frentrup, N. Thiel, V. Junker, W. Behrens, S. Münch, P. Siller, T. Kabelitz,
+            <b>M. Faust</b>, A. Indra, S. Baumgartner, K. Schepanski, T. Amon, U. Roesler, R. Funk, U. Nübel:</span>
+          <span class="title">Agricultural fertilization with poultry manure results in persistent environmental
+            contamination with the pathogen <i>Clostridioides difficile</i>.</span>
+          <span class="venue">Environ. Microbiol., 23, 7591–7602.</span>
+          <a href="https://doi.org/10.1111/1462-2920.15601">doi:10.1111/1462-2920.15601</a>
+        </li>
+        <li>
+          <span class="year">2021</span>
+          <span class="authors"><b>M. Faust</b>, R. Wolke, S. Münch, R. Funk, K. Schepanski:</span>
+          <span class="title">A new Lagrangian in-time particle simulation module (Itpas v1) for atmospheric
+            particle dispersion.</span>
+          <span class="venue">Geosci. Model Dev., 14, 2205–2220.</span>
+          <a href="https://doi.org/10.5194/gmd-14-2205-2021">doi:10.5194/gmd-14-2205-2021</a>
+        </li>
+        <li>
+          <span class="year">2020</span>
+          <span class="authors">N. Thiel, S. Münch, W. Behrens, V. Junker, <b>M. Faust</b>, O. Biniasch, T. Kabelitz,
+            P. Siller, C. Boedeker, P. Schumann, U. Roesler, T. Amon, K. Schepanski, R. Funk, U. Nübel:</span>
+          <span class="title">Airborne bacterial emission fluxes from manure-fertilized agricultural soil.</span>
+          <span class="venue">Microb. Biotechnol., 13, 1631–1647.</span>
+          <a href="https://doi.org/10.1111/1751-7915.13632">doi:10.1111/1751-7915.13632</a>
+        </li>
+      </ol>
+    </section>
+
+    <section id="software">
+      <h2>Research Software</h2>
+      <dl class="entries">
+        <div class="entry">
+          <dt>Targo</dt>
+          <dd><strong>Targeted Output for ICON</strong> (2025) – Python plugin that tracks individual
+            convective clouds and precipitation online inside ICON via the community interfaces ComIn and
+            YAC. <span class="authors-inline"><b>M. Faust</b>, F. Senf.</span><br>
+            <a href="https://gitlab.dkrz.de/icon-targo/targo-online">gitlab.dkrz.de/icon-targo/targo-online</a></dd>
+        </div>
+        <div class="entry">
+          <dt>Dustonly</dt>
+          <dd><strong>Dustonly v1.0</strong> (2023) – dust emission scheme.
+            <span class="authors-inline"><b>M. Faust</b>, S. Gómez Maqueo Anaya, B. Heinold, K. Schepanski,
+            I. Tegen.</span><br>
+            <a href="https://doi.org/10.5281/zenodo.8321174">doi:10.5281/zenodo.8321174</a> ·
+            <a href="https://github.com/Dustonly/Dustonly">github.com/Dustonly/Dustonly</a></dd>
+        </div>
+        <div class="entry">
+          <dt>Itpas</dt>
+          <dd><strong>Itpas v1.0</strong> (2020) – Lagrangian in-time particle simulation module for
+            atmospheric particle dispersion. <span class="authors-inline"><b>M. Faust</b>, K. Schepanski,
+            R. Wolke.</span><br>
+            <a href="https://doi.org/10.5281/zenodo.3932248">doi:10.5281/zenodo.3932248</a></dd>
+        </div>
+      </dl>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <dl class="entries">
+        <div class="entry">
+          <dt>ORCID</dt>
+          <dd><a href="https://orcid.org/0000-0003-1389-8713">0000-0003-1389-8713</a></dd>
+        </div>
+        <div class="entry">
+          <dt>GitHub</dt>
+          <dd><a href="https://github.com/mttfst">github.com/mttfst</a></dd>
+        </div>
+      </dl>
+    </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">© 2026 Matthias Faust · Last updated December 2026</div>
+  </footer>
+  <script src="scrolly.js" defer></script>
+</body>
+</html>
