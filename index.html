@@ -12,7 +12,7 @@
   <meta property="og:description" content="Modelling of the coupled land, atmosphere and aerosol system with ICON and COSMO.">
   <meta property="og:url" content="https://matthias-faust.de/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
   <nav class="topbar">
@@ -48,17 +48,28 @@
                alt="Portrait of Matthias Faust">
           <figcaption>Photo: Lydia Rech</figcaption>
         </figure>
-        <p>Atmospheric scientist with more than ten years of experience in modelling the coupled land,
-          atmosphere and aerosol system. Developer of model components for ICON and COSMO, all published
-          as open-source code. Experienced in large simulations on national supercomputers and in
-          securing computing time as lead applicant.</p>
+        <div class="about-text">
+          <p>“It’s not fair. Children always have to learn, and grown-ups never do.” That was the complaint
+            at our kitchen table over homework one evening, and I had to disagree. Learning is what I do for
+            a living. I spend my days thinking about questions that have no answer yet, and to me that is the
+            real privilege of working in science.</p>
+          <p>I am Matthias, a meteorologist and modeller based in Kiel. I develop numerical models of the
+            atmosphere and the tools around them, mostly to understand how dust and other particles are lifted
+            from the ground, where they travel and what they do there. Much of this work happens in code and
+            data, and before I trust what a model tells me, I want to understand every assumption it makes.
+            Implicit none.</p>
+          <p>My path into science was not a straight line, but what has kept me there is that I find it hard
+            to let go of a problem once I am inside it. Whether it is a grain bouncing over a field, a growing
+            cloud or a bug in a parallel code, I want to understand how it works. Each of these problems has
+            taught me something new, and that is the part of the job I enjoy most.</p>
+        </div>
       </div>
     </section>
 
     <!-- Scroll-driven animation. Frames: data-frames with {i} (zero-padded to data-pad digits), data-count frames.
          Frames have a transparent background. -->
     <section class="scrolly" aria-label="Animation of simulated dust aerosol optical depth"
-             data-frames="assets/anim/frame_{i}.webp" data-count="30" data-pad="3">
+             data-frames="assets/anim/frame_{i}.webp" data-count="31" data-pad="3">
       <div class="scrolly-sticky">
         <div class="scrolly-figure">
           <canvas class="scrolly-canvas" width="900" height="691"></canvas>
@@ -67,16 +78,50 @@
           <img src="assets/anim/colorbar.png" width="900" height="70" alt="Colour scale from 0.05 to above 1.00">
           <figcaption>Dust aerosol optical depth</figcaption>
         </figure>
-        <p class="scrolly-caption">Simulated dust aerosol optical depth, 23–24 April 2019<br>ICON-MUSCAT, 13 km with nests down to 0.8 km.</p>
+        <p class="scrolly-caption">Simulated dust emission from cropland, 23–24 April 2019<br>ICON-MUSCAT, 13 km with nests down to 0.8 km.</p>
+      </div>
+    </section>
+
+    <section id="research" class="wrap wrap-wide">
+      <h2>Research Interests</h2>
+      <p class="lead">My research follows dust and other particles from the surface,
+        along their way through the atmosphere, to their role in a changing Earth system.</p>
+      <div class="cards">
+        <article class="card">
+          <h3>Dust emission from deserts to cropland</h3>
+          <p>Dust emission begins with single grains. Wind sets sand in saltation, and the impacting grains
+            release the fine dust that can travel far. How efficiently this happens depends on soil, moisture,
+            vegetation and surface roughness, whether in a desert, a semi-arid landscape or a field.
+            Agricultural land is my particular focus, because there vegetation cover and management change
+            within days and the surface is shaped by people. At the source, dust affects local air quality and
+            carries away fertile topsoil. Once lifted higher, the particles leave their origin behind, and
+            atmospheric transport turns a local process into a regional impact.</p>
+        </article>
+        <article class="card">
+          <h3>Lagrangian tracking of particles and clouds</h3>
+          <p>Between source and impact lies the path through the atmosphere, and I am interested in it from
+            the perspective of what travels along it. For dust and other particles, this means following them
+            from their source to where they are deposited, and seeing which air masses and conditions they
+            pass through on the way. Clouds can be followed in the same way, as objects that grow and decay
+            within a few hours, so that their whole life cycle becomes visible instead of single snapshots.
+            In the long run I want to bring both together and follow particles into the clouds they become
+            part of. These pathways link an emission in one place to its effects elsewhere, on clouds,
+            precipitation and climate.</p>
+        </article>
+        <article class="card">
+          <h3>From land use to the Earth system</h3>
+          <p>Agricultural land is the largest human-made structure on Earth, and it will keep changing.
+            Climate zones shift, irrigation expands, and the crops and growing regions of the future will
+            differ from today's. The questions this raises are social as much as physical. Where can food
+            still be grown, and how will the land be managed? Every answer changes what is emitted at the
+            surface and, through aerosol, clouds and deposition into the ocean, acts on regional and global
+            climate. Building on what is learned at the source and along the pathways, I want to follow these
+            changes from the local to the global scale under scenarios of future climate and land use.</p>
+        </article>
       </div>
     </section>
 
     <div class="wrap">
-    <section id="research">
-      <h2>Research Interests</h2>
-      <p>How changes in land use and land cover affect clouds, precipitation, drought and water
-        availability, studied with ICON under scenarios of future climate and land use.</p>
-    </section>
 
 
     <section id="software">
@@ -171,6 +216,6 @@
   <footer class="site-footer">
     <div class="wrap">© 2026 Matthias Faust</div>
   </footer>
-  <script src="scrolly.js" defer></script>
+  <script src="scrolly.js?v=6" defer></script>
 </body>
 </html>
