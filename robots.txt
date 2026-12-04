@@ -1,4 +1,0 @@
-User-agent: *
-Disallow:
-
-Sitemap: https://mttfst.github.io/sitemap.xml
