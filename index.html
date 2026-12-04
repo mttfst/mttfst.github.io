@@ -6,11 +6,11 @@
   <title>Dr. Matthias Faust – Atmospheric Scientist</title>
   <meta name="description" content="Dr. Matthias Faust, atmospheric scientist. Modelling of the coupled land, atmosphere and aerosol system with ICON and COSMO.">
   <meta name="author" content="Matthias Faust">
-  <link rel="canonical" href="https://mttfst.github.io/">
+  <link rel="canonical" href="https://matthias-faust.de/">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Dr. Matthias Faust – Atmospheric Scientist">
   <meta property="og:description" content="Modelling of the coupled land, atmosphere and aerosol system with ICON and COSMO.">
-  <meta property="og:url" content="https://mttfst.github.io/">
+  <meta property="og:url" content="https://matthias-faust.de/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -21,9 +21,8 @@
       <ul class="nav">
         <li><a href="#about">About</a></li>
         <li><a href="#research">Research</a></li>
-        <li><a href="#publications">Publications</a></li>
         <li><a href="#software">Software</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#publications">Publications</a></li>
       </ul>
     </div>
   </nav>
@@ -44,8 +43,11 @@
     <section id="about" class="wrap">
       <h2>About</h2>
       <div class="about">
-        <img class="portrait" src="assets/portrait.jpg" width="640" height="640"
-             alt="Portrait of Matthias Faust">
+        <figure class="portrait-figure">
+          <img class="portrait" src="assets/portrait.jpg" width="640" height="640"
+               alt="Portrait of Matthias Faust">
+          <figcaption>Photo: Lydia Rech</figcaption>
+        </figure>
         <p>Atmospheric scientist with more than ten years of experience in modelling the coupled land,
           atmosphere and aerosol system. Developer of model components for ICON and COSMO, all published
           as open-source code. Experienced in large simulations on national supercomputers and in
@@ -54,12 +56,18 @@
     </section>
 
     <!-- Scroll-driven animation. Frames: data-frames with {i} (zero-padded to data-pad digits), data-count frames.
-         With data-count="0" a placeholder is drawn. -->
-    <section class="scrolly" aria-label="Animation of model output"
-             data-frames="assets/anim/frame_{i}.png" data-count="0" data-pad="3">
+         Frames have a transparent background. -->
+    <section class="scrolly" aria-label="Animation of simulated dust aerosol optical depth"
+             data-frames="assets/anim/frame_{i}.webp" data-count="30" data-pad="3">
       <div class="scrolly-sticky">
-        <canvas class="scrolly-canvas" width="1600" height="900"></canvas>
-        <p class="scrolly-caption">Placeholder animation – model output frames follow. Scroll to advance time.</p>
+        <div class="scrolly-figure">
+          <canvas class="scrolly-canvas" width="900" height="691"></canvas>
+        </div>
+        <figure class="scrolly-legend">
+          <img src="assets/anim/colorbar.png" width="900" height="70" alt="Colour scale from 0.05 to above 1.00">
+          <figcaption>Dust aerosol optical depth</figcaption>
+        </figure>
+        <p class="scrolly-caption">Simulated dust aerosol optical depth, 23–24 April 2019<br>ICON-MUSCAT, 13 km with nests down to 0.8 km.</p>
       </div>
     </section>
 
@@ -70,23 +78,31 @@
         availability, studied with ICON under scenarios of future climate and land use.</p>
     </section>
 
-    <section id="position">
-      <h2>Position</h2>
+
+    <section id="software">
+      <h2>Research Software</h2>
       <dl class="entries">
         <div class="entry">
-          <dt>since 10/2025</dt>
-          <dd><strong>Visiting Researcher</strong>, GEOMAR Helmholtz Centre for Ocean Research, Kiel</dd>
+          <dt>Targo</dt>
+          <dd><strong>Targeted Output for ICON</strong> (2025) – Python plugin that tracks individual
+            convective clouds and precipitation online inside ICON via the community interfaces ComIn and
+            YAC. <span class="authors-inline"><b>M. Faust</b>, F. Senf.</span><br>
+            <a href="https://gitlab.dkrz.de/icon-targo/targo-online">gitlab.dkrz.de/icon-targo/targo-online</a></dd>
         </div>
         <div class="entry">
-          <dt>2015–2026</dt>
-          <dd>Research Assistant, Doctoral Researcher and Postdoctoral Researcher, Leibniz Institute for
-            Tropospheric Research (TROPOS), Leipzig – projects <em>Clean Cloud</em> (EU),
-            <em>Airplast</em> and <em>SOARiAL</em></dd>
+          <dt>Dustonly</dt>
+          <dd><strong>Dustonly v1.0</strong> (2023) – dust emission scheme.
+            <span class="authors-inline"><b>M. Faust</b>, S. Gómez Maqueo Anaya, B. Heinold, K. Schepanski,
+            I. Tegen.</span><br>
+            <a href="https://doi.org/10.5281/zenodo.8321174">doi:10.5281/zenodo.8321174</a> ·
+            <a href="https://github.com/Dustonly/Dustonly">github.com/Dustonly/Dustonly</a></dd>
         </div>
         <div class="entry">
-          <dt>11/2023</dt>
-          <dd>Dr. rer. nat. in Meteorology, Leipzig University / TROPOS – thesis:
-            <em>Modelling of Dust Emissions from Agricultural Sources in Europe</em></dd>
+          <dt>Itpas</dt>
+          <dd><strong>Itpas v1.0</strong> (2020) – Lagrangian in-time particle simulation module for
+            atmospheric particle dispersion. <span class="authors-inline"><b>M. Faust</b>, K. Schepanski,
+            R. Wolke.</span><br>
+            <a href="https://doi.org/10.5281/zenodo.3932248">doi:10.5281/zenodo.3932248</a></dd>
         </div>
       </dl>
     </section>
@@ -149,52 +165,11 @@
       </ol>
     </section>
 
-    <section id="software">
-      <h2>Research Software</h2>
-      <dl class="entries">
-        <div class="entry">
-          <dt>Targo</dt>
-          <dd><strong>Targeted Output for ICON</strong> (2025) – Python plugin that tracks individual
-            convective clouds and precipitation online inside ICON via the community interfaces ComIn and
-            YAC. <span class="authors-inline"><b>M. Faust</b>, F. Senf.</span><br>
-            <a href="https://gitlab.dkrz.de/icon-targo/targo-online">gitlab.dkrz.de/icon-targo/targo-online</a></dd>
-        </div>
-        <div class="entry">
-          <dt>Dustonly</dt>
-          <dd><strong>Dustonly v1.0</strong> (2023) – dust emission scheme.
-            <span class="authors-inline"><b>M. Faust</b>, S. Gómez Maqueo Anaya, B. Heinold, K. Schepanski,
-            I. Tegen.</span><br>
-            <a href="https://doi.org/10.5281/zenodo.8321174">doi:10.5281/zenodo.8321174</a> ·
-            <a href="https://github.com/Dustonly/Dustonly">github.com/Dustonly/Dustonly</a></dd>
-        </div>
-        <div class="entry">
-          <dt>Itpas</dt>
-          <dd><strong>Itpas v1.0</strong> (2020) – Lagrangian in-time particle simulation module for
-            atmospheric particle dispersion. <span class="authors-inline"><b>M. Faust</b>, K. Schepanski,
-            R. Wolke.</span><br>
-            <a href="https://doi.org/10.5281/zenodo.3932248">doi:10.5281/zenodo.3932248</a></dd>
-        </div>
-      </dl>
-    </section>
-
-    <section id="contact">
-      <h2>Contact</h2>
-      <dl class="entries">
-        <div class="entry">
-          <dt>ORCID</dt>
-          <dd><a href="https://orcid.org/0000-0003-1389-8713">0000-0003-1389-8713</a></dd>
-        </div>
-        <div class="entry">
-          <dt>GitHub</dt>
-          <dd><a href="https://github.com/mttfst">github.com/mttfst</a></dd>
-        </div>
-      </dl>
-    </section>
     </div>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">© 2026 Matthias Faust · Last updated December 2026</div>
+    <div class="wrap">© 2026 Matthias Faust</div>
   </footer>
   <script src="scrolly.js" defer></script>
 </body>

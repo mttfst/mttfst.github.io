@@ -1,11 +1,12 @@
 :root {
-  --blue: #3873b3;
-  --slate: #455466;
-  --text: #2b2f36;
-  --muted: #5f6b7a;
-  --rule: #d9dee5;
+  --blue: #12667a;      /* petrol: links, subheadings */
+  --accent: #d2601a;    /* glow orange: heading rule, years */
+  --slate: #1d2632;     /* night blue (hero background) */
+  --text: #1d2632;
+  --muted: #5e6b78;
+  --rule: #dbe3e6;
   --bg: #ffffff;
-  --bg-soft: #f5f7fa;
+  --bg-soft: #dce7eb;
 }
 
 * { box-sizing: border-box; }
@@ -36,12 +37,12 @@ main { padding: 0 0 40px; }
 main > .wrap, main > section.wrap { padding-top: 4px; }
 section { margin-top: 36px; }
 h2 {
-  color: var(--blue);
+  color: var(--slate);
   font-size: 1.35rem;
   font-weight: 600;
   margin: 0 0 14px;
   padding-bottom: 6px;
-  border-bottom: 2px solid var(--blue);
+  border-bottom: 2px solid var(--accent);
 }
 h3 {
   color: var(--blue);
@@ -72,11 +73,11 @@ p { margin: 0 0 12px; }
 .pubs li {
   margin-bottom: 14px;
   padding-left: 14px;
-  border-left: 3px solid var(--rule);
+  border-left: 3px solid #bcd7dd;
 }
 .pubs .year {
   display: inline-block;
-  color: var(--blue);
+  color: var(--accent);
   font-weight: 600;
   margin-right: 6px;
 }
@@ -97,6 +98,8 @@ p { margin: 0 0 12px; }
 /* About with portrait */
 .about { display: grid; grid-template-columns: 180px 1fr; gap: 28px; align-items: center; }
 .about p { margin: 0; }
+.portrait-figure { margin: 0; text-align: center; }
+.portrait-figure figcaption { margin-top: 6px; color: var(--muted); font-size: 0.72rem; }
 .portrait {
   width: 180px; height: 180px; border-radius: 50%; object-fit: cover;
   box-shadow: 0 1px 4px rgba(0,0,0,0.12);
@@ -155,17 +158,21 @@ html { scroll-behavior: smooth; scroll-padding-top: 64px; }
 }
 
 /* Scroll-driven animation */
-.scrolly { position: relative; height: 260vh; margin: 40px 0 0; background: var(--bg-soft); }
+.scrolly { position: relative; height: 300vh; margin: 40px 0 0; background: var(--bg-soft); }
 .scrolly-sticky {
   position: sticky; top: 49px; height: calc(100vh - 49px);
   display: flex; flex-direction: column; align-items: center; justify-content: center;
   padding: 16px 20px; gap: 10px;
 }
+.scrolly-figure { position: relative; width: 100%; max-width: 1100px; display: flex; justify-content: center; }
 .scrolly-canvas {
-  width: 100%; max-width: 1100px; height: auto; max-height: calc(100vh - 140px);
-  object-fit: contain; border-radius: 6px; background: #fff;
-  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  display: block; width: 100%; height: auto; max-height: calc(100vh - 220px);
+  object-fit: contain;
 }
+
+.scrolly-legend { margin: 0; width: 100%; max-width: 560px; text-align: center; }
+.scrolly-legend img { display: block; width: 100%; height: auto; }
+.scrolly-legend figcaption { margin-top: 2px; color: var(--text); font-size: 0.85rem; }
 .scrolly-caption { margin: 0; color: var(--muted); font-size: 0.9rem; text-align: center; }
 
 @media (max-width: 720px) {
@@ -177,5 +184,5 @@ html { scroll-behavior: smooth; scroll-padding-top: 64px; }
   .hero-caption { left: 20px; right: 20px; bottom: 12px; }
   .entry { grid-template-columns: 1fr; gap: 0; }
   .entry dt { font-weight: 600; color: var(--slate); }
-  .scrolly { height: 200vh; }
+  .scrolly { height: 240vh; }
 }
