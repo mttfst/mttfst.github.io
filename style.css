@@ -52,6 +52,23 @@ h3 {
 }
 p { margin: 0 0 12px; }
 
+/* Research cards */
+.wrap-wide { max-width: 1140px; }
+.lead {
+  max-width: 760px; margin: 34px auto 36px; text-align: center;
+  font-size: 1.3rem; line-height: 1.55; font-weight: 400; color: var(--slate);
+  text-wrap: balance;
+}
+@media (max-width: 720px) { .lead { font-size: 1.12rem; margin: 22px auto 26px; } }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.card {
+  background: var(--bg); border: 1px solid var(--rule); border-top: 3px solid var(--accent);
+  border-radius: 6px; padding: 18px 20px 20px;
+}
+.card h3 { margin: 0 0 10px; color: var(--slate); font-size: 1.05rem; line-height: 1.35; }
+.card p { margin: 0; font-size: 0.93rem; line-height: 1.6; }
+@media (max-width: 960px) { .cards { grid-template-columns: 1fr; } }
+
 /* Entry lists (position, software, contact) */
 .entries { margin: 0; }
 .entry {
@@ -96,8 +113,9 @@ p { margin: 0 0 12px; }
 
 
 /* About with portrait */
-.about { display: grid; grid-template-columns: 180px 1fr; gap: 28px; align-items: center; }
+.about { display: grid; grid-template-columns: 180px 1fr; gap: 28px; align-items: start; }
 .about p { margin: 0; }
+.about-text p + p { margin-top: 0.9em; }
 .portrait-figure { margin: 0; text-align: center; }
 .portrait-figure figcaption { margin-top: 6px; color: var(--muted); font-size: 0.72rem; }
 .portrait {
@@ -181,7 +199,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 64px; }
   .hero { min-height: 58vh; }
   .hero .name { font-size: 2.1rem; }
   .hero-text { padding-bottom: 64px; }
-  .hero-caption { left: 20px; right: 20px; bottom: 12px; }
+  .hero-caption { left: 20px; right: 20px; bottom: 12px; text-align: right; }
   .entry { grid-template-columns: 1fr; gap: 0; }
   .entry dt { font-weight: 600; color: var(--slate); }
   .scrolly { height: 240vh; }
